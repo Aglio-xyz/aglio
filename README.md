@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://aglio.xyz/icon.svg" width="128" height="128" alt="Aglio logo" />
+  <img src="./docs/assets/aglio-logo.svg" width="128" height="128" alt="Aglio logo: hand-drawn garlic bulb drawn like an engineering part, with dimensions and annotations" />
 </p>
 
 # Aglio
