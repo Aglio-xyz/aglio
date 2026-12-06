@@ -39,9 +39,9 @@ Public images are on GitHub Container Registry. Pin a release tag, `latest`
 only follows published tags:
 
 ```sh
-docker pull ghcr.io/h4kbas/aglio-worker:0.119.0
-docker pull ghcr.io/h4kbas/aglio-migrate:0.119.0
-docker pull ghcr.io/h4kbas/aglio-runner:0.119.0
+docker pull ghcr.io/aglio-xyz/aglio-worker:0.119.0
+docker pull ghcr.io/aglio-xyz/aglio-migrate:0.119.0
+docker pull ghcr.io/aglio-xyz/aglio-runner:0.119.0
 ```
 
 ## Releases are built from tags
