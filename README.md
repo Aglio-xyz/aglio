@@ -10,7 +10,7 @@ with verification evidence, and responds to review feedback. Humans merge.
 
 Site: <https://aglio.xyz>
 
-This repository holds the published desktop builds and container images of
+This repository holds the published desktop builds of
 Aglio. The source code is developed in a private repository, so this repository
 only carries release artifacts, their notes and the license.
 
